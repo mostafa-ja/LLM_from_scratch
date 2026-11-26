@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Code Style: Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 
-> **An educational, first-principles tutorial and production-grade implementation of a GPT-2 (124M) language model, Byte Pair Encoding (BPE) tokenizer, and pretraining data pipeline in PyTorch — with zero black-box dependencies.**
+> **An educational, first-principles implementation of a GPT-2 (124M) language model, Byte Pair Encoding (BPE) tokenizer, and pretraining data pipeline in PyTorch — following Andrej Karpathy's [*Let's reproduce GPT-2 (124M)*](https://www.youtube.com/watch?v=l8pRSuU81PU) tutorial series, with each step studied in more depth. The training runs demonstrated in this repository are small-scale (a 6.8M-parameter configuration on Tiny Shakespeare); the FineWeb-Edu pipeline is implemented for streaming and sharding, and no completed full-scale 124M pretraining run is claimed.**
 
 ---
 
@@ -388,7 +388,8 @@ tests/test_train.py ..                                                   [100%]
   - [*Let's reproduce GPT-2 (124M)*](https://www.youtube.com/watch?v=l8pRSuU81PU)
 - **Radford et al. (2019)** — [*Language Models are Unsupervised Multitask Learners*](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) (OpenAI GPT-2 Paper)
 - **Vaswani et al. (2017)** — [*Attention Is All You Need*](https://arxiv.org/abs/1706.03762)
-- **Hugging Face** — For the [*FineWeb-Edu*](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) dataset and `tiktoken`.
+- **Hugging Face** — For the [*FineWeb-Edu*](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) dataset.
+- **OpenAI** — For `tiktoken` and the original GPT-2 weights used for logit-parity verification.
 
 ---
 
